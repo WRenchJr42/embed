@@ -1,0 +1,8 @@
+#ignore 
+*
+
+#keep 
+!*.c
+!*.h
+!Makefile
+!.gitignore

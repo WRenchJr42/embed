@@ -1,8 +1,15 @@
 #ignore 
 *
-
+!*/
 #keep 
 !*.c
 !*.h
+!*.py
+!*.yml
 !Makefile
 !.gitignore
+!config.txt
+
+__pycache__/ 
+.pytest_cache/
+

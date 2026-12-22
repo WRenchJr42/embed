@@ -1,0 +1,4 @@
+status=0x1F
+busy=-5
+enabled=1
+name=sensor
